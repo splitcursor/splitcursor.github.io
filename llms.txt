@@ -1,0 +1,17 @@
+# SplitCursor
+
+> Free Windows program (until 2027-01-31) that gives every mouse on one PC its own cursor, and keeps a touch screen separate: a touch on a kiosk monitor never moves the mouse cursor or steals the window you were typing in.
+
+Korean: 한 PC에 마우스를 여러 대 꽂으면 마우스마다 커서를 하나씩 주고, 터치 모니터(키오스크)를 눌러도 마우스 커서와 쓰던 창은 그대로인 Windows 프로그램. 2027년 1월 31일까지 무료.
+
+- Use it when: two people share one PC with two mice; a front desk PC has a customer touch screen (kiosk) next to the staff monitor; touching the touch screen makes the mouse cursor jump.
+- Features: a cursor per mouse (5 shapes, 8 colours, 75-300% size), touch screen kept apart from the mouse cursor and the active window, starts with Windows, settings saved to a file, one-click update.
+- Platform: Windows desktop. Installs per user, no admin needed.
+- Price: free until 2027-01-31.
+
+## Links
+
+- [Site (Korean)](https://splitcursor.github.io/)
+- [Download SplitCursor.exe](https://github.com/splitcursor/splitcursor.github.io/releases/latest/download/SplitCursor.exe)
+- [Releases](https://github.com/splitcursor/splitcursor.github.io/releases)
+- [Contact (KakaoTalk open chat)](https://open.kakao.com/o/sLLsaOZi)

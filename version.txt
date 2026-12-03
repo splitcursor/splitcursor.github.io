@@ -1,4 +1,4 @@
 version=1.0.0
 url=https://github.com/splitcursor/splitcursor.github.io/releases/download/v1.0.0/SplitCursor.exe
-sha256=d8b77d00de2f3f8eb54f90dc0058e75bb6ea065457bd1e6fc2b43a916f0dd584
-freeuntil=2027-03-31
+sha256=4691992849362f84146e8ec23627c226455dcd6e0bae4019507b8aeed09128d2
+freeuntil=2027-01-31

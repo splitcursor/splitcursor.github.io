@@ -3,9 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SplitCursor</title>
-<meta name="description" content="한 PC에서 마우스마다 커서를 하나씩, 터치 화면도 따로 쓰는 Windows 프로그램">
+<title>SplitCursor - 마우스마다 커서 따로, 터치 화면 따로 (Windows)</title>
+<meta name="description" content="SplitCursor는 한 PC에 마우스를 여러 대 꽂으면 마우스마다 커서를 하나씩 주고, 터치 모니터(키오스크)를 눌러도 마우스 커서와 쓰던 창이 그대로인 Windows 프로그램이에요. 2027년 1월 31일까지 무료.">
+<link rel="canonical" href="https://splitcursor.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://splitcursor.github.io/">
+<meta property="og:title" content="SplitCursor - 마우스마다 커서 따로, 터치 화면 따로">
+<meta property="og:description" content="한 PC에서 마우스마다 커서를 하나씩. 터치 모니터를 눌러도 마우스 커서와 쓰던 창은 그대로. Windows용, 2027년 1월 31일까지 무료.">
+<meta property="og:image" content="https://splitcursor.github.io/images/main.png">
+<meta property="og:locale" content="ko_KR">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SplitCursor",
+  "url": "https://splitcursor.github.io/",
+  "description": "Windows program that gives every mouse on one PC its own cursor, and keeps a touch screen (kiosk) separate so a touch never moves the mouse cursor or steals the active window. 한 PC에서 마우스마다 커서를 하나씩, 터치 화면도 따로 쓰는 Windows 프로그램.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows",
+  "softwareVersion": "1.0.0",
+  "inLanguage": "ko",
+  "image": "https://splitcursor.github.io/images/main.png",
+  "screenshot": "https://splitcursor.github.io/images/main.png",
+  "downloadUrl": "https://github.com/splitcursor/splitcursor.github.io/releases/latest/download/SplitCursor.exe",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW", "priceValidUntil": "2027-01-31" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "마우스 두 대로 커서 두 개를 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "마우스 나누기를 켜면 마우스마다 커서가 하나씩 보여요. 커서 모양과 색도 마우스마다 따로 골라요." } },
+    { "@type": "Question", "name": "터치 모니터를 누르면 마우스 커서가 튀어요", "acceptedAnswer": { "@type": "Answer", "text": "SplitCursor는 터치 모니터를 따로 써요. 키오스크 화면을 눌러도 마우스 커서와 쓰던 창은 그대로예요." } },
+    { "@type": "Question", "name": "무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 31일까지 무료예요." } }
+  ]
+}
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="css/site.css">
 </head>
@@ -29,7 +64,7 @@
         <div>
           <a class="btn" href="https://github.com/splitcursor/splitcursor.github.io/releases/latest/download/SplitCursor.exe">Windows용 다운로드</a>
         </div>
-        <p class="meta">1.0.0 버전, 2027년 3월 31일까지 무료</p>
+        <p class="meta">1.0.0 버전, 2027년 1월 31일까지 무료</p>
       </div>
       <figure class="shot shot--hero" data-slot="hero" data-kind="product" data-alt="SplitCursor 설정 창 전체">
         <img src="images/main.png" width="1821" height="933" fetchpriority="high" alt="SplitCursor 설정 창. 왼쪽에 Mouse, 터치패널, 키보드, 오른쪽에 모니터 두 대 지도와 커서 모양, 크기, 색">
@@ -58,6 +93,17 @@
         <div class="row"><dt>자동 실행</dt><dd>컴퓨터를 켜면 같이 켜져요.</dd></div>
         <div class="row"><dt>설정 파일</dt><dd>고른 것을 파일로 저장하고 다른 PC에서 불러와요.</dd></div>
         <div class="row"><dt>업데이트</dt><dd>새 버전이 나오면 메뉴에 떠요. 누르면 바로 바뀌어요.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="rows" aria-labelledby="faq-h">
+    <div class="container rows__grid">
+      <h2 id="faq-h">자주 묻는 것</h2>
+      <dl class="rows__list">
+        <div class="row"><dt>마우스 두 대, 커서 두 개?</dt><dd>마우스 나누기를 켜면 마우스마다 커서가 하나씩 보여요. 커서 모양과 색도 마우스마다 따로 골라요.</dd></div>
+        <div class="row"><dt>터치하면 커서가 튀어요</dt><dd>터치 모니터를 따로 써요. 키오스크 화면을 눌러도 마우스 커서와 쓰던 창은 그대로예요.</dd></div>
+        <div class="row"><dt>무료인가요?</dt><dd>2027년 1월 31일까지 무료예요.</dd></div>
       </dl>
     </div>
   </section>
