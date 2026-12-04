@@ -1,5 +1,5 @@
 /* Hallmark · shape: product page, own order (screen, cursors, rows, install close) · genre: modern-minimal · theme: brand (SplitCursor app colours, touch-app/MainForm.cs 2026-12-03) · job: try (download)
- * paper: oklch(100% 0 0) · accent: oklch(52.2% 0.203 262) · display: Pretendard Variable · body: Pretendard Variable · hero: Stage, the real window bleeding off the right edge · nav: edge-aligned, wordmark and one link · footer: colophon block · signature: the app's own window, big, cut by the edge
+ * paper: oklch(100% 0 0) · accent: oklch(52.2% 0.203 262) · display: Pretendard Variable · body: Pretendard Variable · hero: Stage, the real window whole in the right column · nav: edge-aligned, wordmark and one link · footer: colophon block · signature: the app's own window, big, cut by the edge
  * axes: white/grotesk-sans/blue · posture: restrained · contrast: pass · fold: pass · imagery: screenshots 4 (the app drawing itself off screen) · v2.0.0 */
 /* Hallmark · pre-emit critique: P3 H4 E4 S4 R5 V4 · weakest: P, a download page has little to argue; let the real window carry it and kept the words to the app's own nouns */
 @import url("./tokens.css");
@@ -31,12 +31,12 @@ h1, h2 { line-height: 1.18; }
 
 /* hero */
 .hero { display: grid; align-items: center; min-height: calc(100dvh - 72px); padding-block: var(--space-xl) var(--space-2xl); }
-.hero__grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
 .hero h1 { font-size: clamp(2.5rem, 4vw + 0.75rem, 4.5rem); }
 .hero__text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
 .hero__text .lead { color: var(--color-ink-2); max-width: 30ch; }
 .meta { font-size: var(--text-sm); color: var(--color-muted); }
-.shot--hero { width: min(1040px, 72vw); aspect-ratio: 1821 / 933; }
+.shot--hero { width: 100%; aspect-ratio: 1821 / 933; }
 
 /* cursors */
 .cursors { padding-block: var(--section-gap) var(--section-gap-s); }
@@ -73,7 +73,6 @@ h1, h2 { line-height: 1.18; }
 @media (max-width: 60rem) {
   .hero { min-height: auto; padding-block: var(--space-xl) var(--space-3xl); }
   .hero__grid, .get__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
-  .shot--hero { width: 100%; }
   .head-split h2, .head-split .lead, .rows__grid h2, .rows__list, .mark--foot, .foot__links, .foot__legal { grid-column: 1 / -1; }
   .foot__legal { justify-self: start; }
   .row { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
